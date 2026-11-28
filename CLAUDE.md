@@ -166,6 +166,6 @@
 | 格式、Lint、型別檢查與測試設定位置 | `eslint.config.js`、`tsconfig.json`、`vitest.config.ts`、`playwright.config.ts` |
 | 打包、部署與 CI 要求 | 待確認；目前無 CI，`desktop:build` 在 Windows 未驗證 |
 | 需求、架構與交接文件 | `PRODUCT.md`、`DESIGN.md`、`ARCHITECTURE.md`（待人確認）；`docs/HANDOFF.md`；`docs/01-brief.md`、`docs/02-prd.md`（已確認）、`docs/03-srs.md`（已確認，FR-11 待看）、`docs/04-sad.md`、`docs/05-sds.md`、`docs/06-test-plan.md`（皆為草稿，待審查）；`docs/LESSONS.md`；工作票在 `issues/` |
-| 範本與守衛 | `docs-templates/`（Brief/PRD/SRS/SAD/SDS/Test Plan/追溯/Lessons 文件模板）、`agent-templates/`（AGENTS 規則與選用 Stop hook）、`.claude/hooks/`（guard-git／guard-secrets，需要 `jq`）、`.mcp.json`；來源與授權見 `THIRD-PARTY-NOTICES.md` |
+| 範本與守衛 | `D:/Project/home-repo/templates/docs-templates/`（Brief/PRD/SRS/SAD/SDS/Test Plan/追溯/Lessons 文件模板）、`D:/Project/home-repo/templates/agent-templates/`（AGENTS 規則與選用 Stop hook）、`.claude/hooks/`（guard-git／guard-secrets，需要 `jq`）、`.mcp.json`；來源與授權見 `THIRD-PARTY-NOTICES.md` |
 
 分支、HEAD、當前進度與測試結果屬於變動狀態，放在交接紀錄；不要寫成永久有效的專案規定。

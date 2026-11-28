@@ -1,6 +1,6 @@
 # Juicy Calendar —— agent 工作規則
 
-> 來源：`agent-templates/AGENTS.safe.md`，併入接手前 demo 的專案規則。
+> 來源：`D:/Project/home-repo/templates/agent-templates/AGENTS.safe.md`，併入接手前 demo 的專案規則。
 > 與 `CLAUDE.md`（初始化與協作流程）、`CODING_STANDARD.md`（程式碼規範）並用。
 
 ## 規格在哪
